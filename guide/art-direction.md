@@ -1,4 +1,4 @@
-[Arai Design](../README.md) / Art direction
+[arai.engineering](../README.md) / Art direction
 
 # Make ordinary controls distinctive
 
@@ -39,13 +39,15 @@ For static ornament, draw a frame with simple straight stretches between the det
 
 When space runs out, remove an ornamental end piece before reducing the space for a value.
 
-### Worked detail · fitting a border to a native field
+### Fit a border to a native field
 
 The [source border](../figures/field-edge.svg) uses the geometry above. The vertical slice is 44 ÷ 160 = 27.5%. The horizontal slice is 44 ÷ 196 ≈ 22.449%. The destination border is 16 CSS pixels wide on each side in this example. The padding inside it can change independently.
 
+<!-- demo:field -->
+
 ```html
 <label for="archive-name">Project name</label>
-<input id="archive-name" type="text" value="Patagonia">
+<input id="archive-name" type="text" value="Yerba mate">
 ```
 
 ```css

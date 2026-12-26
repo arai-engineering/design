@@ -1,4 +1,4 @@
-[Arai Design](../README.md) / Working with agents
+[arai.engineering](../README.md) / Working with agents
 
 # Design what people need to inspect
 

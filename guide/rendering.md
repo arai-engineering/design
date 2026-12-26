@@ -1,4 +1,4 @@
-[Arai Design](../README.md) / Technology
+[arai.engineering](../README.md) / Technology
 
 # Choose a renderer for each part of the task
 
@@ -8,7 +8,7 @@ A single window can contain a text editor, a vector scale and a moving image. Ea
 
 | Need | First choice | Change course when… |
 | --- | --- | --- |
-| App state, derived values and composition | TypeScript with [Svelte 5](https://svelte.dev/docs/svelte/overview) for new reactive clients, or the existing framework | A static document works with HTML and a little scripting, or a native application already supplies this layer. |
+| App state, derived values and composition | TypeScript with [Svelte](https://svelte.dev/docs/svelte/overview) for new reactive clients, or the existing framework | A static document works with HTML and a little scripting, or a native application already supplies this layer. |
 | Text, focus, selection, forms and tables | Native HTML with explicit labels and the correct input type | A complex composite control needs proven focus management. Evaluate an unstyled accessible primitive against the actual task. |
 | Material, typography, layout and simple state changes | CSS custom properties, grid, container queries, gradients and transitions | A shape encodes geometry or a relationship that is hard to express as boxes. |
 | Frames, scales, connectors and editable curves | SVG paths with a shared coordinate model | Frequent changes to many individual marks dominate a measured frame. First simplify or group them. |
@@ -17,6 +17,18 @@ A single window can contain a text editor, a vector scale and a moving image. Ea
 | Custom compositing, simulation or 3D | A suitable engine, WebGL or WebGPU after a small feasibility test | The effect adds little to the task, exceeds the target device budget or lacks a viable fallback. Simplify the effect. |
 
 For a native desktop, mobile or game engine project, start with the platform's editor widgets, accessibility APIs and drawing tools. Keep these decisions about ownership, geometry and update frequency. A web runtime is optional.
+
+## When a version matters
+
+Check the target project's manifest, lockfile and supported devices first. Keep exact versions in that project. Name a major in a design decision when an API changes the implementation.
+
+| If the implementation uses… | Compatibility boundary | In an existing project |
+| --- | --- | --- |
+| Svelte runes such as `$state` and `$derived` | [Svelte 5 introduced runes](https://svelte.dev/docs/svelte/what-are-runes). | Keep the local reactivity model for a legacy component. A labelled field works without Svelte. |
+| `new Application()`, then `await app.init(options)` and `app.canvas` | This is the [PixiJS 8 application lifecycle](https://pixijs.com/8.x/guides/migrations/v8). | In a v7 scene follow the existing constructor and view API. When adopting v8, wait for initialisation before attaching the canvas and handle an abandoned view. |
+| A browser capability such as WebGPU | Test availability and successful initialisation on supported devices. | Provide a simpler rendering path if the device or context is unavailable. |
+
+Neither library is required by the guide. Record the capability, the evidence for requiring it and the fallback. Revisit that decision when the workload or device support changes.
 
 ## Worked choice · a terrain inspector
 

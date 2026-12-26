@@ -1,0 +1,4 @@
+interface:
+  display_name: "arai.engineering Design"
+  short_description: "Design and test a distinctive product interaction"
+  default_prompt: "Use $arai-design to review this control, identify what the user needs to verify, and test its behaviour when interrupted."
