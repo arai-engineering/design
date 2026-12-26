@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="160" viewBox="0 0 196 160">
+  <title>Field border with fixed corner details</title>
+    <g fill="none" stroke="#172f32">
+      <g fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M1.5 44V18L18 1.5H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+      <path d="M1.5 44V116" stroke-width="3"/>
+      <path d="M8 44V116" stroke-width="1.5"/>
+      <g transform="translate(0 160) scale(1 -1)" fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M1.5 44V18L18 1.5H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+    </g>
+    <g transform="translate(196 0) scale(-1 1)" fill="none" stroke="#172f32">
+      <g fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M1.5 44V18L18 1.5H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+      <path d="M1.5 44V116" stroke-width="3"/>
+      <path d="M8 44V116" stroke-width="1.5"/>
+      <g transform="translate(0 160) scale(1 -1)" fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M1.5 44V18L18 1.5H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+    </g>
+    <path d="M44 1.5H152M44 158.5H152" stroke="#172f32" stroke-width="3"/>
+    <path d="M44 8H152M44 152H152" stroke="#172f32" stroke-width="1.5"/>
+</svg>

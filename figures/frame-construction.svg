@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1120" height="428" viewBox="0 0 1120 428" role="img"
+     aria-labelledby="frame-title frame-description">
+  <title id="frame-title">Nine-slice construction for a text field</title>
+  <desc id="frame-description">Two vertical and two horizontal cuts divide the original border into nine regions. The wider field uses identical corner ornaments and longer horizontal edges. The centre is left clear for editable text and the caret. A separate focus outline surrounds the whole field.</desc>
+  <rect width="1120" height="428" fill="#faf7ee"/>
+  <g fill="#172f32" font-family="Georgia, 'Times New Roman', serif" font-size="35">
+    <text x="50" y="58">Source artwork</text>
+    <text x="418" y="58">Wider input</text>
+  </g>
+  <g fill="#172f32" font-family="Arial, Helvetica, sans-serif" font-size="23">
+    <text x="51" y="96">Cut along the guides.</text>
+    <text x="419" y="96">Extend the edges. Keep each corner at its original size.</text>
+  </g>
+
+  <!-- The source measures 196 by 160. Only the horizontal edge lengths change. -->
+  <g transform="translate(64 157)">
+    <g fill="none" stroke="#172f32">
+      <g fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M0 44V18L18 0H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+      <path d="M0 44V116" stroke-width="3"/>
+      <path d="M8 44V116" stroke-width="1.5"/>
+      <g transform="translate(0 160) scale(1 -1)" fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M0 44V18L18 0H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+    </g>
+    <g transform="translate(196 0) scale(-1 1)" fill="none" stroke="#172f32">
+      <g fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M0 44V18L18 0H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+      <path d="M0 44V116" stroke-width="3"/>
+      <path d="M8 44V116" stroke-width="1.5"/>
+      <g transform="translate(0 160) scale(1 -1)" fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M0 44V18L18 0H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+    </g>
+    <path d="M44 0H152M44 160H152" stroke="#172f32" stroke-width="3"/>
+    <path d="M44 8H152M44 152H152" stroke="#172f32" stroke-width="1.5"/>
+    <path d="M44 -18V178M152 -18V178M-18 44H214M-18 116H214"
+          fill="none" stroke="#a33819" stroke-width="2.5" stroke-dasharray="7 5"/>
+  </g>
+  <path d="M309 237H372M359 224L372 237L359 250"
+        fill="none" stroke="#172f32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(430 157)">
+    <rect x="-12" y="-12" width="650" height="184" rx="8"
+          fill="none" stroke="#00685e" stroke-width="4"/>
+    <g fill="none" stroke="#172f32">
+      <g fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M0 44V18L18 0H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+      <path d="M0 44V116" stroke-width="3"/>
+      <path d="M8 44V116" stroke-width="1.5"/>
+      <g transform="translate(0 160) scale(1 -1)" fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M0 44V18L18 0H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+    </g>
+    <g transform="translate(626 0) scale(-1 1)" fill="none" stroke="#172f32">
+      <g fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M0 44V18L18 0H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+      <path d="M0 44V116" stroke-width="3"/>
+      <path d="M8 44V116" stroke-width="1.5"/>
+      <g transform="translate(0 160) scale(1 -1)" fill="none" stroke="#172f32" stroke-linejoin="miter">
+        <path d="M0 44V18L18 0H44" stroke-width="3"/>
+        <path d="M8 44V22L22 8H44" stroke-width="1.5"/>
+        <path d="M15 38L38 15" stroke-width="1.5"/>
+        <path d="M26.5 16L37 26.5L26.5 37L16 26.5Z" fill="#faf7ee" stroke-width="2"/>
+        <path d="M26.5 21L32 26.5L26.5 32L21 26.5Z" fill="#00685e" stroke="none"/>
+      </g>
+    </g>
+    <path d="M44 0H582M44 160H582" stroke="#172f32" stroke-width="3"/>
+    <path d="M44 8H582M44 152H582" stroke="#172f32" stroke-width="1.5"/>
+    <text x="222" y="92" text-anchor="end" font-family="Georgia, 'Times New Roman', serif"
+          font-size="37" fill="#172f32">Patagonia</text>
+    <path d="M227 58V102" stroke="#00685e" stroke-width="3"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#172f32">
+    <path d="M51 380H94" stroke="#a33819" stroke-width="2.5" stroke-dasharray="7 5"/>
+    <text x="107" y="387">Slice guides</text>
+    <path d="M427 366V394" stroke="#00685e" stroke-width="3"/>
+    <text x="444" y="387">Native text and caret</text>
+    <rect x="878" y="369" width="31" height="22" rx="3" fill="none" stroke="#00685e" stroke-width="3"/>
+    <text x="924" y="387">Focus outline</text>
+  </g>
+</svg>
