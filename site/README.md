@@ -29,6 +29,6 @@ Run `bun test tools` to build and check local links, anchors, assets and the por
 
 ## GitHub Pages
 
-In [Pages settings](https://github.com/arai-engineering/design/settings/pages), choose **Deploy from a branch**, select **gh-pages** and **/(root)**, then save. Only the compiled site belongs on that branch. Keep source changes on the design branch. Publishing is manual.
+The [Pages workflow](../.github/workflows/pages.yml) runs `bun test tools` to build and check the site on pull requests to `main`. Each push to `main` repeats those checks and publishes the tested contents of `dist/` to [design.arai.engineering](https://design.arai.engineering/). Pull requests never deploy.
 
-For each release, run `bun test tools` in a fresh source checkout. In a separate checkout of `gh-pages`, replace the previous site with the contents of `dist/`, including the Spanish pages and assets. Keep `.nojekyll` at the root and preserve `CNAME` if a custom domain has been configured. Review the diff, commit and push to `gh-pages`. Check the landing page, `es/` and `guide.html` at the URL shown in Pages settings.
+To republish the current site, open [GitHub Pages in Actions](https://github.com/arai-engineering/design/actions/workflows/pages.yml) and choose **Run workflow** on `main`. The [Pages settings](https://github.com/arai-engineering/design/settings/pages) hold the custom domain and HTTPS configuration. Keep **GitHub Actions** as the publishing source.
