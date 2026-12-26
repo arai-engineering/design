@@ -26,3 +26,9 @@ Open `dist/index.html` in a browser. The Spanish edition starts at `dist/es/inde
 Edit [the tales](tales.ts), [templates](build.ts), [styles](style.css) or [browser interactions](reader.js). The guide pages come from the repository Markdown. Rebuild after edits.
 
 Run `bun test tools` to build and check local links, anchors, assets and the portable skill. Then check one tale in each language at a narrow width, use the print control without dragging, change reading size and press Escape. Repeat with reduced motion, images off and JavaScript disabled. Story text, sources and chapter links should remain available.
+
+## GitHub Pages
+
+In [Pages settings](https://github.com/arai-engineering/design/settings/pages), choose **Deploy from a branch**, select **gh-pages** and **/(root)**, then save. Only the compiled site belongs on that branch. Keep source changes on the design branch. Publishing is manual.
+
+For each release, run `bun test tools` in a fresh source checkout. In a separate checkout of `gh-pages`, replace the previous site with the contents of `dist/`, including the Spanish pages and assets. Keep `.nojekyll` at the root and preserve `CNAME` if a custom domain has been configured. Review the diff, commit and push to `gh-pages`. Check the landing page, `es/` and `guide.html` at the URL shown in Pages settings.
