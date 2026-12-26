@@ -1,4 +1,4 @@
-[Arai Design](../README.md) / Field study
+[arai.engineering](../README.md) / Field study
 
 # XR Mix · a dial, a graph and two ways to commit
 
