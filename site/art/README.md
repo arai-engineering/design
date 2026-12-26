@@ -1,6 +1,4 @@
-# Illustration credits
-
-The three WebP illustrations are AI-generated interpretations made with OpenAI’s built-in image generator. They illustrate these retellings. They are contemporary digital works, independent of the illustrations in the source publications. The monochrome comparison is a browser effect.
+# Illustration prompts
 
 ## Shared prompt
 

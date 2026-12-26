@@ -16,8 +16,7 @@ const chapters = [
   ["studies/folktales.md", "Argentine folktales", "folktales"],
   ["studies/xr-mix.md", "XR Mix", "xr-mix"],
   ["guide/skill.md", "Use the skill", "skill"],
-  [".agents/skills/arai-design/SKILL.md", "Skill instructions", "instructions"],
-  ["site/art/README.md", "Art credits", "credits"]
+  [".agents/skills/arai-design/SKILL.md", "Skill instructions", "instructions"]
 ] as const;
 
 const routes = new Map<string,string>(chapters.map(([source,,slug]) => [source, slug + ".html"]));
@@ -58,7 +57,7 @@ function page(title: string, body: string, section: "guide" | "skill" | "tales",
   </header>
   <main class="wrap" id="main">${body}</main>
   <footer class="wrap"><span>arai.engineering</span>
-    <a href="${up}folktales.html#read-the-sources" hreflang="en">${es ? "Fuentes y créditos" : "Sources &amp; credits"}</a>
+    <a href="${up}folktales.html#read-the-sources" hreflang="en">${es ? "Fuentes de los relatos" : "Story sources"}</a>
   </footer>
 </body></html>`;
 }
@@ -165,7 +164,7 @@ async function guidePage([source, title, slug]: typeof chapters[number]) {
       return `${attr}="${link}${hash ? "#" + hash : ""}"`;
     })
     .replaceAll("<table>", '<div class="scroll"><table>').replaceAll("</table>", "</table></div>");
-  const labels = new Map([["guide","Field guide"],["folktales","Field studies"],["skill","For agents"],["credits","Colophon"]]);
+  const labels = new Map([["guide","Field guide"],["folktales","Field studies"],["skill","For agents"]]);
   const nav = chapters.map(([file, label, key]) =>
     (labels.has(key) ? `<div class="label">${labels.get(key)}</div>` : "") +
     `<a href="${routes.get(file)}"${current(key === slug)}>${label}</a>`).join("");

@@ -2,7 +2,7 @@
 
 # Argentine folktales
 
-Read the stories in English or Argentine Spanish. Drag the print control, tap either end or use the keyboard to compare monochrome with colour. Open the reader to change the type size. The [field study](../studies/folktales.md) explains how the interactions work and credits the sources.
+Read the stories in English or Argentine Spanish. Drag the print control, tap either end or use the keyboard to compare monochrome with colour. Open the reader to change the type size. The [field study](../studies/folktales.md) explains how the interactions work and links to the story sources.
 
 | The gift of yerba mate | The fox and the armadillo | The Zonda wind |
 | --- | --- | --- |
@@ -23,6 +23,6 @@ Open `dist/index.html` in a browser. The Spanish edition starts at `dist/es/inde
 
 ## Make a change
 
-Edit [the tales](tales.ts), [templates](build.ts), [styles](style.css) or [browser interactions](reader.js). The guide pages come from the repository Markdown. [Artwork credits](art/README.md) include the prompts. Rebuild after edits.
+Edit [the tales](tales.ts), [templates](build.ts), [styles](style.css) or [browser interactions](reader.js). The guide pages come from the repository Markdown. Rebuild after edits.
 
 Run `bun test tools` to build and check local links, anchors, assets and the portable skill. Then check one tale in each language at a narrow width, use the print control without dragging, change reading size and press Escape. Repeat with reduced motion, images off and JavaScript disabled. Story text, sources and chapter links should remain available.

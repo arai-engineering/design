@@ -32,6 +32,6 @@ These are short new retellings in English and Argentine Spanish. Dialogue, pacin
 - **The fox and the armadillo** follows [tale 317, told by Ciro Francisco Barrientos in Tilcara, Jujuy, in 1953](https://www.cervantesvirtual.com/obra-visor/cuentos-y-leyendas-populares-de-la-argentina-tomo-ii--0/html/0109bb74-82b2-11df-acc7-002185ce6064_42.html), collected by Berta Vidal de Battini. The order of crops matters to the trick.
 - **The Zonda wind** follows [the Mendoza education manual, page 68](https://www.mendoza.gov.ar/wp-content/uploads/sites/15/2019/08/Manual-EA-web.pdf#page=68). The story explains the wind through Gilanco's actions and their consequences.
 
-The [illustrations](../site/art/README.md) are contemporary AI-generated artwork for this demo. The [reader code](../site/reader.js) and [styles](../site/style.css) belong to this example. Other products can use the same test for an interruptible control without adopting the prints or the type.
+The [reader code](../site/reader.js) and [styles](../site/style.css) belong to this example. Other products can use the same test for an interruptible control without adopting the prints or the type.
 
 [Review the interaction →](../guide/review.md)
